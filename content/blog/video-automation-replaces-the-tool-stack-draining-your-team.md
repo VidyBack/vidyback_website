@@ -2,7 +2,7 @@
 title: "Video Automation Replaces the Tool Stack Draining Your Team"
 description: "Too many tools, not enough content? Learn how video automation consolidates your ecommerce social stack and keeps posts consistent without the manual work."
 category: "social"
-image: "https://images.pexels.com/photos/28117882/pexels-photo-28117882.jpeg?auto=compress&cs=tinysrgb&w=1260"
+image: "https://images.pexels.com/photos/1188751/pexels-photo-1188751.jpeg?auto=compress&cs=tinysrgb&w=1260"
 tags: ["SocialMediaAutomation","EcommerceMarketing","VideoMarketing","DTCBrands","VidyBack"]
 source: "frekto"
 received: "2026-11-23T03:31:12.424Z"
