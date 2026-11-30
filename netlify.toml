@@ -1,5 +1,12 @@
 # Netlify Configuration File
 
+# Send the Netlify subdomain to the real domain so Google indexes one copy.
+[[redirects]]
+from = "https://vidyback.netlify.app/*"
+to = "https://vidyback.com/:splat"
+status = 301
+force = true
+
 # Blog post URLs renamed from /blog-post-N.html to keyword slugs.
 # 301 redirects so old links (search indexing, backlinks, bookmarks) keep working.
 [[redirects]]

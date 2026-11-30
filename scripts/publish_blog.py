@@ -47,7 +47,7 @@ import markdown
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT_DIR = os.path.join(ROOT, 'content', 'blog')
-SITE = 'https://www.vidyback.com'
+SITE = 'https://vidyback.com'
 # A known-good post to copy the page layout from (falls back to the newest post).
 TEMPLATE = 'online-marketing-platform-for-small-businesses.html'
 

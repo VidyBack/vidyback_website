@@ -25,7 +25,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = 'https://www.vidyback.com'
+SITE = 'https://vidyback.com'
 FONT = os.path.join(ROOT, 'scripts', 'fonts', 'Outfit-Variable.ttf')
 LOGO = os.path.join(ROOT, 'images', 'logo.png')
 OUT_DIR = os.path.join(ROOT, 'images', 'og')

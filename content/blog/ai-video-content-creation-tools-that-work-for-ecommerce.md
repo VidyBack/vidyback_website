@@ -36,7 +36,7 @@ If a tool checks all five, it is doing real automation. If it checks two or thre
 
 ## Automation Handles Distribution, Not Your Brand Strategy
 
-One thing worth saying plainly: automated posting does not replace the judgment calls that make a brand feel like a brand. You still need to review content before it goes live, particularly when a new product drops or your messaging shifts. Automation handles the distribution side reliably; the brand strategy side still needs a person. As we covered when looking at how video automation can [replace the tool stack draining your team](https://www.vidyback.com/video-automation-replaces-the-tool-stack-draining-your-team), the goal is freeing up your time for the decisions that actually need you, not removing you from the picture.
+One thing worth saying plainly: automated posting does not replace the judgment calls that make a brand feel like a brand. You still need to review content before it goes live, particularly when a new product drops or your messaging shifts. Automation handles the distribution side reliably; the brand strategy side still needs a person. As we covered when looking at how video automation can [replace the tool stack draining your team](https://vidyback.com/video-automation-replaces-the-tool-stack-draining-your-team), the goal is freeing up your time for the decisions that actually need you, not removing you from the picture.
 
 ## Choosing the Right AI Video Tool for Your Store
 
@@ -44,4 +44,4 @@ For ecommerce store owners who want a tool that covers the full loop, from catal
 
 ## Sources
 
-- [Best AI Tools for Social Media Automation | VidyBack](https://www.vidyback.com/best-ai-tools-for-social-media-automation)
+- [Best AI Tools for Social Media Automation | VidyBack](https://vidyback.com/best-ai-tools-for-social-media-automation)

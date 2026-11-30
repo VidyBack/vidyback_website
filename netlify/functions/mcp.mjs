@@ -18,7 +18,7 @@
 
 export const config = { path: '/mcp' };
 
-const SITE = 'https://www.vidyback.com';
+const SITE = 'https://vidyback.com';
 const SERVER_INFO = { name: 'vidyback-blog', version: '1.0.0' };
 const PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const MAX_ARTICLE_CHARS = 200000;

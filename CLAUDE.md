@@ -2,6 +2,8 @@
 
 Static marketing site for vidyback.com. There's no build step: Netlify deploys the `main` branch as-is.
 
+Every absolute URL (canonical, `og:url`, `og:image`, JSON-LD, sitemap, feed) uses `https://vidyback.com`, never `www.` or `vidyback.netlify.app`: both of those redirect, and pointing Google at them split rankings and stopped it re-crawling pages.
+
 ## Posts published from Frekto
 
 Frekto publishes through the MCP endpoint at `https://vidyback.com/mcp` (no `www`: that host redirects, which can break POSTs) (`netlify/functions/mcp.mjs`, tool `publish_post`). It only commits the article as `content/blog/<slug>.md`; the `publish-blog` GitHub Action then runs `scripts/publish_blog.py`, `scripts/og_images.py` and `scripts/update_feed.py` to build and push the real post. To publish an article by hand the same way, add a `.md` file there (format in the `publish_blog.py` docstring) and push.

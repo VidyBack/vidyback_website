@@ -80,7 +80,7 @@ A full-screen vertical template with the product animating in, the store's brand
 Yes, but you'll usually have to make all your content somewhere else first and then import it. Platforms built for ecommerce connect to Shopify and similar stores, pull in your product data and help make the content, which saves a lot of time.
 
 **How many social media posts should an ecommerce store publish per week?**
-Consistency matters more than volume. Many small stores do well posting three to seven times a week on their main channels (we explain why in [why posting 5 to 7 times a week beats posting once](https://www.vidyback.com/why-posting-5-7-times-a-week-beats-posting-once)). A tool that lets you schedule a week of content in one sitting makes that realistic, even for a one-person shop.
+Consistency matters more than volume. Many small stores do well posting three to seven times a week on their main channels (we explain why in [why posting 5 to 7 times a week beats posting once](https://vidyback.com/why-posting-5-7-times-a-week-beats-posting-once)). A tool that lets you schedule a week of content in one sitting makes that realistic, even for a one-person shop.
 
 **Is AI-made social media content good enough to represent my brand?**
 It has improved a lot. The better ecommerce tools start from your actual brand, including colours, logo, product names and tone, rather than a generic template. You can still review and edit everything before it posts.
