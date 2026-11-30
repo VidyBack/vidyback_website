@@ -561,6 +561,11 @@ from = "/social-media-management-platforms-for-ecommerce.html"
 to = "/social-media-management-platforms-for-ecommerce"
 status = 301
 
+[[redirects]]
+from = "/ai-video-content-creation-tools-that-work-for-ecommerce.html"
+to = "/ai-video-content-creation-tools-that-work-for-ecommerce"
+status = 301
+
 [[headers]]
 for = "/*"
 [headers.values]
