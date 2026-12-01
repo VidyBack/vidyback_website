@@ -573,6 +573,31 @@ from = "/ai-video-content-creation-tools-that-work-for-ecommerce.html"
 to = "/ai-video-content-creation-tools-that-work-for-ecommerce"
 status = 301
 
+[[redirects]]
+from = "/free-online-upc-code-generator.html"
+to = "/free-online-upc-code-generator"
+status = 301
+
+[[redirects]]
+from = "/upc-code-generator"
+to = "/free-online-upc-code-generator"
+status = 301
+
+[[redirects]]
+from = "/upc-generator"
+to = "/free-online-upc-code-generator"
+status = 301
+
+[[redirects]]
+from = "/ai-social-media-post-generator.html"
+to = "/ai-social-media-post-generator"
+status = 301
+
+[[redirects]]
+from = "/ai-post-generator"
+to = "/ai-social-media-post-generator"
+status = 301
+
 [[headers]]
 for = "/*"
 [headers.values]
