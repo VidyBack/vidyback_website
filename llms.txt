@@ -22,6 +22,7 @@ VidyBack is template-based with AI assistance. You stay in control of what gets 
 
 - Free plan: 3 products, free templates, 480p video, no auto-posting.
 - Pro plan: $14.99/month. 5 products, Pro templates, up to 1080p, unlimited downloads, auto-posting and scheduling, bulk video ads, Brand Kit, custom music, priority support.
+- Yearly: $99.99/year, about 44% less than paying monthly.
 - 7-day free trial.
 
 ## Who it's for

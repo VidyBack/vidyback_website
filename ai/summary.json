@@ -30,8 +30,8 @@
     "currency": "USD",
     "plans": [
       { "name": "Free", "price": 0, "billingPeriod": "month" },
-      { "name": "Pro", "price": 9.99, "billingPeriod": "month" },
-      { "name": "Yearly", "price": 6.99, "billingPeriod": "month (billed yearly)" }
+      { "name": "Pro", "price": 14.99, "billingPeriod": "month" },
+      { "name": "Yearly", "price": 8.33, "billingPeriod": "month (billed yearly)" }
     ]
   },
   "links": {
