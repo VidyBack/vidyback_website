@@ -598,6 +598,16 @@ from = "/ai-post-generator"
 to = "/ai-social-media-post-generator"
 status = 301
 
+[[redirects]]
+from = "/best-tool-to-create-branded-social-media-videos-automatically.html"
+to = "/best-tool-to-create-branded-social-media-videos-automatically"
+status = 301
+
+[[redirects]]
+from = "/how-to-schedule-posts-to-instagram-facebook-and-tiktok-at-once.html"
+to = "/how-to-schedule-posts-to-instagram-facebook-and-tiktok-at-once"
+status = 301
+
 [[headers]]
 for = "/*"
 [headers.values]
