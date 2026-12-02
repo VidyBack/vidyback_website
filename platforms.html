@@ -39,6 +39,26 @@
     <meta name="twitter:description" content="VidyBack Platforms - Connect Shopify, WooCommerce, Wix, Squarespace, Jumpseller, Etsy & Ecwid. Auto-generate social content for ecommerce.">
     <meta name="twitter:image" content="https://www.vidyback.com/images/og-image.png">
 
+    <!-- FAQPage Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What ecommerce platforms does VidyBack work with?",
+          "acceptedAnswer": { "@type": "Answer", "text": "VidyBack connects with Shopify, Etsy, Wix, Jumpseller, Ecwid, Squarespace and WooCommerce, pulling product data directly from your store to generate content." }
+        },
+        {
+          "@type": "Question",
+          "name": "What social media platforms can I post to with VidyBack?",
+          "acceptedAnswer": { "@type": "Answer", "text": "VidyBack publishes to Instagram, TikTok, Facebook, YouTube and Pinterest from a single connected catalog." }
+        }
+      ]
+    }
+    </script>
+
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
@@ -419,6 +439,17 @@
 .app-item:last-child { flex: none; margin-left: auto; }
 .app-item a:hover { opacity: 0.8; }
 @media (max-width: 768px) { .apps-container { justify-content: center; flex-direction: column; text-align: center; } .app-item { flex: none; } .app-item:last-child { margin-left: 0; margin-top: 20px; } }
+
+/* FAQ teaser */
+.faq-teaser-section { padding: 80px 0; background: var(--color-bg); }
+.faq-teaser-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 40px; }
+.faq-teaser-item { background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: var(--border-radius-md); padding: 24px; box-shadow: var(--shadow-sm); transition: var(--transition-normal); }
+.faq-teaser-item:hover { border-color: rgba(29,81,117,0.2); box-shadow: var(--shadow-md); transform: translateY(-3px); }
+.faq-teaser-item h3 { font-size: 1rem; font-weight: 700; color: var(--color-text-dark); margin-bottom: 8px; }
+.faq-teaser-item p { font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; }
+.faq-teaser-cta { text-align: center; margin-top: 40px; }
+.faq-teaser-cta p { font-size: 1rem; color: var(--color-text-muted); margin-bottom: 16px; }
+@media (max-width: 768px) { .faq-teaser-grid { grid-template-columns: 1fr; } }
 </style>
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-P738P31V8L"></script>
@@ -695,6 +726,33 @@
                     </div>
                 </div>
 
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ teaser -->
+    <section class="faq-teaser-section">
+        <div class="container">
+            <div class="section-header-integrations">
+                <span class="badge">Common Questions</span>
+                <h2>Platform &amp; integration questions</h2>
+                <p>Quick answers about what VidyBack connects to and where it posts.</p>
+            </div>
+
+            <div class="faq-teaser-grid">
+                <div class="faq-teaser-item">
+                    <h3>What ecommerce platforms does VidyBack work with?</h3>
+                    <p>VidyBack connects with Shopify, Etsy, Wix, Jumpseller, Ecwid, Squarespace and WooCommerce, pulling product data directly from your store to generate content.</p>
+                </div>
+                <div class="faq-teaser-item">
+                    <h3>What social media platforms can I post to with VidyBack?</h3>
+                    <p>VidyBack publishes to Instagram, TikTok, Facebook, YouTube and Pinterest from a single connected catalog.</p>
+                </div>
+            </div>
+
+            <div class="faq-teaser-cta">
+                <p>Have more questions?</p>
+                <a href="faq" class="btn btn-secondary"><span>View Full FAQ <i class="fa-solid fa-arrow-right"></i></span></a>
             </div>
         </div>
     </section>
