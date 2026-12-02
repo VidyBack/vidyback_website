@@ -10,8 +10,8 @@ register it.
 For each post this pulls headline, url, description and datePublished
 straight out of that JSON-LD block (falling back to the og:description
 meta tag if a description is missing from it), rewrites the url's
-https://www.vidyback.com host to the https://vidyback.netlify.app host
-feed.xml has always used, and emits one <item> per post sorted oldest
+https://www.vidyback.com host (if any is left) to https://vidyback.com, the
+host feed.xml uses, and emits one <item> per post sorted oldest
 to newest, matching the publish order the feed already used by hand.
 
 It is idempotent: rerunning it with no new posts leaves feed.xml
@@ -33,7 +33,7 @@ from html import unescape
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEED_PATH = os.path.join(ROOT, 'feed.xml')
 WWW_HOST = 'https://www.vidyback.com'
-FEED_HOST = 'https://vidyback.netlify.app'
+FEED_HOST = 'https://vidyback.com'
 
 CHANNEL_TITLE = 'VidyBack Blog'
 CHANNEL_LINK = f'{FEED_HOST}/blog'

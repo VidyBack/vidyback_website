@@ -15,12 +15,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Free Favicon &amp; App Icon Generator for Shopify &amp; Ecommerce Sites</title>
-                        <li><a href="free-online-profit-margin-calculator">Profit Margin Calculator</a></li>
-                        <li><a href="free-online-privacy-policy-generator">Privacy Policy Generator</a></li>
-                        <li><a href="free-online-discount-code-generator">Discount Code Generator</a></li>
-                        <li><a href="free-online-serp-preview-tool">Google SERP Preview Tool</a></li>
-                        <li><a href="free-online-hashtag-counter">Hashtag Counter</a></li>
-                        <li><a href="tools" style="color:var(--color-gold);font-weight:600;">View all tools &rarr;</a></li>
+    <meta name="description" content="Generate a complete favicon set - ICO, PNG, Apple touch icon, Android icons - from any logo. Crop, preview in realistic mockups, download as ZIP. Free, no signup.">
+    <link rel="canonical" href="https://vidyback.com/free-online-favicon-generator">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Lora:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
@@ -32,15 +28,15 @@
     <link rel="apple-touch-icon" href="images/favicon.png">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="VidyBack">
-    <meta property="og:image" content="https://www.vidyback.com/images/og-image.png">
+    <meta property="og:image" content="https://vidyback.com/images/og-image.png">
     <meta property="og:title" content="Free Favicon &amp; App Icon Generator for Shopify &amp; Ecommerce Sites">
     <meta property="og:description" content="Generate a complete favicon and app icon set from your logo. Crop, preview in browser/iOS/Android mockups, download ZIP. Free, no signup.">
-    <meta property="og:url" content="https://www.vidyback.com/free-online-favicon-generator">
+    <meta property="og:url" content="https://vidyback.com/free-online-favicon-generator">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@vidyback">
     <meta name="twitter:title" content="Free Favicon &amp; App Icon Generator for Shopify &amp; Ecommerce Sites">
     <meta name="twitter:description" content="Generate a complete favicon set from your logo. Free, no signup, nothing uploaded.">
-    <meta name="twitter:image" content="https://www.vidyback.com/images/og-image.png">
+    <meta name="twitter:image" content="https://vidyback.com/images/og-image.png">
 
     <script type="application/ld+json">
     {
@@ -447,7 +443,7 @@
         <div class="cta-strip">
             <h3>Spend less time on manual content creation</h3>
             <p>VidyBack auto-generates and schedules product videos from your Shopify catalog - with your branding, on autopilot.</p>
-            <a href="https://www.vidyback.com/" class="cta-btn">Learn About VidyBack <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="https://vidyback.com/" class="cta-btn">Learn About VidyBack <i class="fa-solid fa-arrow-right"></i></a>
         </div>
     </div>
 </section>
@@ -495,6 +491,8 @@
                 <ul>
                     <li><a href="/#how-it-works">How It Works</a></li>
                     <li><a href="features">Features</a></li>
+                    <li><a href="new-product-auto-post">New Product Auto Post</a></li>
+                        <li><a href="ai-social-media-post-generator">AI Post Generator</a></li>
                     <li><a href="pricing">Pricing</a></li>
                     <li><a href="about">About</a></li>
                     <li><a href="contact">Contact</a></li>
@@ -521,6 +519,7 @@
             <nav class="footer-links-col" aria-label="Company navigation">
                 <h3>Company</h3>
                 <ul>
+                    <li><a href="https://frekto.ai/b/vidyback" target="_blank" rel="noopener">Latest Updates</a></li>
                     <li><a href="privacypolicy">Privacy Policy</a></li>
                     <li><a href="terms">Terms of Service</a></li>
                     <li><a href="cookies-policy">Cookies Policy</a></li>
@@ -590,6 +589,7 @@
             document.querySelectorAll('a[href*="vidyback"]').forEach(function (a) {
                 try {
                     var url = new URL(a.href);
+                    if (!/(^|\.)vidyback\.com$/.test(url.hostname)) return; // e.g. frekto.ai/b/vidyback
                     Object.keys(defaults).forEach(function (k) { url.searchParams.set(k, defaults[k]); });
                     a.href = url.toString();
                 } catch (e) {}

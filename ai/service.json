@@ -1,6 +1,6 @@
 {
   "name": "VidyBack",
-  "url": "https://vidyback.netlify.app/",
+  "url": "https://vidyback.com/",
   "category": "AI Social Media Automation Software for Ecommerce",
   "description": "VidyBack connects to an online store's product catalog and automatically generates branded Instagram Reels, TikTok videos, and social media posts, removing the need for manual video editing or content design.",
   "pricingTier": "Freemium",
@@ -15,13 +15,13 @@
       },
       {
         "name": "Pro",
-        "price": 9.99,
+        "price": 14.99,
         "billingPeriod": "month",
         "notes": "1,000 AI credits/month, brand kit, scheduled posting"
       },
       {
         "name": "Yearly",
-        "price": 6.99,
+        "price": 8.33,
         "billingPeriod": "month, billed annually"
       }
     ]

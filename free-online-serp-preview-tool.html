@@ -18,11 +18,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"></noscript>
-    <meta name="description" content="Free Google SERP preview tool with pixel-accurate title & description truncation. Check your meta title checker results for desktop and mobile.">
-    <title>Free Google SERP Preview Tool - Meta Title & Description Checker</title>
+    <meta name="description" content="Free Google SERP tool. See how your title and meta description look in Google on desktop and mobile, with pixel-accurate truncation. No signup.">
+    <title>Free Google SERP Tool: Preview Titles &amp; Meta Descriptions</title>
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://www.vidyback.com/free-online-serp-preview-tool">
+    <link rel="canonical" href="https://vidyback.com/free-online-serp-preview-tool">
 
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
@@ -32,58 +32,111 @@
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="VidyBack">
-    <meta property="og:image" content="https://www.vidyback.com/images/og-image.png">
+    <meta property="og:image" content="https://vidyback.com/images/og-image.png">
     <meta property="og:image:width" content="640">
     <meta property="og:image:height" content="360">
-    <meta property="og:title" content="Free Google SERP Preview Tool - Meta Title & Description Checker">
-    <meta property="og:description" content="See exactly how your title and description will render in Google search, with pixel-accurate truncation, right in your browser.">
-    <meta property="og:url" content="https://www.vidyback.com/free-online-serp-preview-tool">
+    <meta property="og:title" content="Free Google SERP Tool: Preview Titles &amp; Meta Descriptions">
+    <meta property="og:description" content="Preview your title and meta description in Google search, on desktop and mobile, cut off by real pixel width. Free, no signup.">
+    <meta property="og:url" content="https://vidyback.com/free-online-serp-preview-tool">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@vidyback">
-    <meta name="twitter:title" content="Free Google SERP Preview Tool - Meta Title & Description Checker">
-    <meta name="twitter:description" content="See exactly how your title and description will render in Google search, with pixel-accurate truncation, right in your browser.">
-    <meta name="twitter:image" content="https://www.vidyback.com/images/og-image.png">
+    <meta name="twitter:title" content="Free Google SERP Tool: Preview Titles &amp; Meta Descriptions">
+    <meta name="twitter:description" content="Preview your title and meta description in Google search, on desktop and mobile, cut off by real pixel width. Free, no signup.">
+    <meta name="twitter:image" content="https://vidyback.com/images/og-image.png">
 
     <!-- FAQPage Schema Markup -->
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "How long should a meta title be?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "As a rough guide, aim for 50-60 characters, but the real limit is pixel width, not character count, since Google truncates titles around 580px wide on desktop. A title full of narrow letters like i and l can run longer than 60 characters and still fit, while one full of wide capitals can truncate well before 50."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Does Google always use my meta description?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No. Google frequently rewrites or replaces the meta description with a snippet pulled directly from the page content, especially if your description doesn't closely match the searcher's query or is missing entirely. Writing a good description improves the odds Google uses it, but doesn't guarantee it."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Why did Google truncate my title even though it's under 60 characters?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Because truncation is based on rendered pixel width, not character count. A shorter title made of wide characters, like capital letters and W's, M's, and O's, can take up more horizontal space than a longer title made of narrow characters, and get cut off sooner."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is the mobile or desktop snippet more important to optimize for?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "For most ecommerce stores, mobile matters more since the majority of shopping searches happen on phones, and mobile's narrower width truncates titles and descriptions sooner than desktop. Check both, but if you have to prioritize one, make sure your primary keyword and value proposition survive the mobile truncation point."
-                }
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How long should a meta title be?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "As a rough guide, aim for 50-60 characters, but the real limit is pixel width, not character count, since Google truncates titles around 580px wide on desktop. A title full of narrow letters like i and l can run longer than 60 characters and still fit, while one full of wide capitals can truncate well before 50."
             }
-        ]
+        },
+        {
+            "@type": "Question",
+            "name": "Does Google always use my meta description?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Google frequently rewrites or replaces the meta description with a snippet pulled directly from the page content, especially if your description doesn't closely match the searcher's query or is missing entirely. Writing a good description improves the odds Google uses it, but doesn't guarantee it."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why did Google truncate my title even though it's under 60 characters?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Because truncation is based on rendered pixel width, not character count. A shorter title made of wide characters, like capital letters and W's, M's, and O's, can take up more horizontal space than a longer title made of narrow characters, and get cut off sooner."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is the mobile or desktop snippet more important to optimize for?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For most ecommerce stores, mobile matters more since the majority of shopping searches happen on phones, and mobile's narrower width truncates titles and descriptions sooner than desktop. Check both, but if you have to prioritize one, make sure your primary keyword and value proposition survive the mobile truncation point."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is a SERP tool?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "SERP stands for search engine results page. A SERP preview tool shows how your page's title, URL and meta description will appear in Google's results, so you can see what searchers see and fix anything that gets cut off before you publish."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How many characters will Google show in a title?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually around 50 to 60 characters on desktop, but Google actually cuts titles by pixel width (about 580px), not by character count. Wide letters like W and M use more space than narrow ones like i and l, which is why this tool measures pixels."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How do I test my title tag before publishing?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Paste the title and meta description into this tool, check both the desktop and mobile previews, and keep rewriting until your main keyword and reason to click show before the cut-off point."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is this SERP tool free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It's free, needs no signup, and runs entirely in your browser, so nothing you type is sent anywhere."
+            }
+        }
+    ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free Google SERP Tool",
+    "url": "https://vidyback.com/free-online-serp-preview-tool",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any (runs in the browser)",
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    },
+    "description": "Preview your title and meta description in Google search, on desktop and mobile, cut off by real pixel width. Free, no signup.",
+    "publisher": {
+        "@type": "Organization",
+        "name": "VidyBack",
+        "url": "https://vidyback.com/"
     }
+}
     </script>
 
     <!-- Google Analytics -->
@@ -292,7 +345,19 @@
             .form-card { padding: 20px 16px; }
             .serp-preview-box { padding: 16px; }
         }
-    </style>
+    
+        .content-wrapper ol.steps, .content-wrapper ul.points { margin: 0 0 18px 1.4em; }
+        .content-wrapper ul.points { list-style: disc; }
+        .content-wrapper ol.steps li, .content-wrapper ul.points li { font-size: 1.02rem; line-height: 1.8; margin-bottom: 8px; padding-left: 4px; }
+        .content-wrapper .ref-table { width: 100%; border-collapse: collapse; margin: 6px 0 22px; font-size: .95rem; }
+        .content-wrapper .ref-table th, .content-wrapper .ref-table td { border-bottom: 1px solid rgba(32,74,107,.1); padding: 10px 12px; text-align: left; vertical-align: top; }
+        .content-wrapper .ref-table th { font-family: var(--font-heading); color: var(--color-text-dark); }
+        .content-wrapper .ref-table code { font-family: var(--font-mono, monospace); font-size: .9em; white-space: nowrap; }
+        @media (max-width: 520px) { .content-wrapper .ref-table { font-size: .82rem; } .content-wrapper .ref-table th, .content-wrapper .ref-table td { padding: 8px 6px; } }
+        .related-tools { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 24px; }
+        .related-tools a { border: 1px solid rgba(32,74,107,.15); border-radius: 50px; padding: 8px 16px; font-weight: 600; font-size: .9rem; color: var(--color-text-dark); background: #fff; }
+        .related-tools a:hover { border-color: var(--color-purple); color: var(--color-purple); }
+</style>
 </head>
 <body>
 
@@ -330,9 +395,9 @@
         <div class="container">
             <p style="margin-bottom:14px;"><a href="tools" style="color:var(--color-text-muted);font-size:.85rem;font-weight:500;display:inline-flex;align-items:center;gap:6px;"><i class="fa-solid fa-arrow-left" style="font-size:.7rem;"></i> All free tools</a></p>
         <span class="badge">Free Tool</span>
-            <h1>Google SERP <span>Preview Tool</span></h1>
-            <p>See exactly how your title and description will look in Google search, truncated by real pixel width, not a guessed character count.</p>
-            <div class="privacy-note"><i class="fa-solid fa-lock"></i> Measured entirely in your browser with canvas text metrics - no data ever leaves your device.</div>
+            <h1>Free Google SERP <span>Tool</span></h1>
+            <p>Preview exactly how your page will look in Google search results. This SERP tool cuts your title and meta description at the same pixel width Google does, on desktop and mobile, so you can fix them before you publish.</p>
+            <div class="privacy-note"><i class="fa-solid fa-lock"></i> Measured entirely in your browser with canvas text metrics. No data ever leaves your device.</div>
         </div>
     </section>
 
@@ -451,6 +516,24 @@
     <section class="content-section">
         <div class="container">
             <div class="content-wrapper">
+                <h2>How to Use This Google SERP Tool</h2>
+                <ol class="steps">
+                    <li><strong>Paste your page title</strong> (the title tag) and <strong>meta description</strong> into the boxes above, plus the page URL.</li>
+                    <li><strong>Switch between desktop and mobile</strong> to see where each one gets cut off with "...".</li>
+                    <li><strong>Watch the pixel counters.</strong> Green means safe, amber means close to the limit, red means Google will cut it off.</li>
+                    <li><strong>Rewrite until the important words fit</strong>, then copy the final version into your store or CMS.</li>
+                </ol>
+
+                <h2>Google Title and Meta Description Length Cheat Sheet</h2>
+                <p>These are the widths this tool uses. Google doesn't publish exact numbers and they shift a little over time, so treat them as close guides rather than hard rules.</p>
+                <table class="ref-table">
+                    <thead><tr><th></th><th>Desktop</th><th>Mobile</th><th>Rough character guide</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>Title</strong></td><td>about 580px</td><td>about 380px per line</td><td>50 to 60 characters</td></tr>
+                        <tr><td><strong>Meta description</strong></td><td>about 920px</td><td>about 640px</td><td>150 to 160 characters</td></tr>
+                    </tbody>
+                </table>
+
                 <h2>Why Pixel Width Matters More Than Character Count</h2>
                 <p>Google doesn't count characters when it decides whether to truncate your title or description, it measures rendered width in pixels. Letters aren't all the same width: an "i" or "l" takes up a fraction of the space a "W" or "M" does. That means two titles with the exact same character count can behave completely differently, one fits cleanly, the other gets cut off mid-word with an ellipsis. This is the single most common thing generic character-counter tools get wrong, and why this tool measures actual rendered text width instead of just counting letters.</p>
 
@@ -464,6 +547,14 @@
                     <p><strong>Stronger:</strong> "Handmade Leather Wallets for Men & Women - Northwind Goods"</p>
                 </div>
                 <p>The second version leads with the searchable keyword phrase, keeps the brand name at the end where it's safe to lose, and is far more likely to survive truncation intact on both desktop and mobile.</p>
+
+                <h2>More Free SEO Tools for Your Store</h2>
+                <div class="related-tools">
+                    <a href="free-online-seo-health-score">SEO Health Score</a>
+                    <a href="free-online-readability-checker">Readability Checker</a>
+                    <a href="free-online-hashtag-counter">Hashtag Counter</a>
+                    <a href="tools">All free tools</a>
+                </div>
 
                 <div class="faq-block">
                     <h2>Frequently Asked Questions</h2>
@@ -482,6 +573,22 @@
                     <div class="faq-item">
                         <h3>Is the mobile or desktop snippet more important to optimize for?</h3>
                         <p>For most ecommerce stores, mobile matters more since the majority of shopping searches happen on phones, and mobile's narrower width truncates titles and descriptions sooner than desktop. Check both, but if you have to prioritize one, make sure your primary keyword and value proposition survive the mobile truncation point.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What is a SERP tool?</h3>
+                        <p>SERP stands for search engine results page. A SERP preview tool shows how your page's title, URL and meta description will appear in Google's results, so you can see what searchers see and fix anything that gets cut off before you publish.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How many characters will Google show in a title?</h3>
+                        <p>Usually around 50 to 60 characters on desktop, but Google actually cuts titles by pixel width (about 580px), not by character count. Wide letters like W and M use more space than narrow ones like i and l, which is why this tool measures pixels.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How do I test my title tag before publishing?</h3>
+                        <p>Paste the title and meta description into this tool, check both the desktop and mobile previews, and keep rewriting until your main keyword and reason to click show before the cut-off point.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Is this SERP tool free?</h3>
+                        <p>Yes. It's free, needs no signup, and runs entirely in your browser, so nothing you type is sent anywhere.</p>
                     </div>
                 </div>
             </div>
@@ -793,6 +900,8 @@
                     <ul>
                         <li><a href="#how-it-works">How It Works</a></li>
                         <li><a href="features">Features</a></li>
+                        <li><a href="new-product-auto-post">New Product Auto Post</a></li>
+                        <li><a href="ai-social-media-post-generator">AI Post Generator</a></li>
                         <li><a href="pricing">Pricing</a></li>
                         <li><a href="about">About</a></li>
                         <li><a href="contact">Contact</a></li>
@@ -825,6 +934,7 @@
                 <nav class="footer-links-col" aria-label="Company navigation">
                     <h3>Company</h3>
                     <ul>
+                        <li><a href="https://frekto.ai/b/vidyback" target="_blank" rel="noopener">Latest Updates</a></li>
                         <li><a href="privacypolicy">Privacy Policy</a></li>
                         <li><a href="terms">Terms of Service</a></li>
                         <li><a href="cookies-policy">Cookies Policy</a></li>

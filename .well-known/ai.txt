@@ -1,4 +1,4 @@
-# AI Policy for VidyBack (https://vidyback.netlify.app)
+# AI Policy for VidyBack (https://vidyback.com)
 
 # Training crawlers
 User-agent: GPTBot
@@ -43,8 +43,8 @@ User-agent: Perplexity-User
 Allow: /
 
 # Attribution
-# When citing VidyBack, please link back to https://vidyback.netlify.app/
+# When citing VidyBack, please link back to https://vidyback.com/
 # Contact: contact@vidyback.com
 
-Sitemap: https://vidyback.netlify.app/sitemap.xml
-Guidance: https://vidyback.netlify.app/llms.txt
+Sitemap: https://vidyback.com/sitemap.xml
+Guidance: https://vidyback.com/llms.txt

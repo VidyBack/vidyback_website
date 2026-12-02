@@ -22,7 +22,7 @@
     <title>Free Privacy Policy Generator for Shopify & Ecommerce Stores</title>
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://www.vidyback.com/free-online-privacy-policy-generator">
+    <link rel="canonical" href="https://vidyback.com/free-online-privacy-policy-generator">
 
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
@@ -32,17 +32,17 @@
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="VidyBack">
-    <meta property="og:image" content="https://www.vidyback.com/images/og-image.png">
+    <meta property="og:image" content="https://vidyback.com/images/og-image.png">
     <meta property="og:image:width" content="640">
     <meta property="og:image:height" content="360">
     <meta property="og:title" content="Free Privacy Policy Generator for Shopify & Ecommerce Stores">
     <meta property="og:description" content="Build a GDPR/CCPA-aware privacy policy template instantly, right in your browser. No signup, nothing stored.">
-    <meta property="og:url" content="https://www.vidyback.com/free-online-privacy-policy-generator">
+    <meta property="og:url" content="https://vidyback.com/free-online-privacy-policy-generator">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@vidyback">
     <meta name="twitter:title" content="Free Privacy Policy Generator for Shopify & Ecommerce Stores">
     <meta name="twitter:description" content="Build a GDPR/CCPA-aware privacy policy template instantly, right in your browser. No signup, nothing stored.">
-    <meta name="twitter:image" content="https://www.vidyback.com/images/og-image.png">
+    <meta name="twitter:image" content="https://vidyback.com/images/og-image.png">
 
     <!-- FAQPage Schema Markup -->
     <script type="application/ld+json">
@@ -168,7 +168,9 @@
         .disclaimer-box { max-width: 1100px; margin: 28px auto 0; background: rgba(245,166,35,0.09); border: 1.5px solid rgba(245,166,35,0.4); border-radius: var(--border-radius-md); padding: 18px 22px; display: flex; gap: 14px; align-items: flex-start; }
         .disclaimer-box i { color: var(--color-gold); font-size: 1.3rem; margin-top: 2px; flex-shrink: 0; }
         .disclaimer-box strong { display: block; color: var(--color-text-dark); font-size: 0.95rem; margin-bottom: 4px; }
-        .disclaimer-box p { font-size: 0.88rem; color: var(--color-text-main); line-height: 1.55; }
+        .pp-grid > * { min-width: 0; }
+        .disclaimer-box > div { flex: 1; min-width: 0; text-align: left; }
+        .disclaimer-box p { font-size: 0.88rem; color: var(--color-text-main); line-height: 1.55; max-width: none; margin: 0; }
         .disclaimer-box.compact { margin: 0 0 18px; padding: 14px 18px; }
 
         .privacy-note { max-width: 1100px; margin: 14px auto 0; text-align: center; font-size: 0.85rem; color: var(--color-text-muted); display: flex; align-items: center; justify-content: center; gap: 8px; }
@@ -176,9 +178,9 @@
 
         /* --- Tool layout --- */
         .tool-section { padding: 36px 0 80px; }
-        .pp-grid { display: grid; grid-template-columns: 1fr; gap: 24px; max-width: 1300px; margin: 0 auto; align-items: start; }
+        .pp-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; max-width: 1300px; margin: 0 auto; align-items: start; }
         @media (min-width: 960px) {
-            .pp-grid { grid-template-columns: 1fr 1.15fr; gap: 28px; }
+            .pp-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 28px; }
         }
 
         .form-card { background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: var(--border-radius-lg); box-shadow: var(--shadow-md); padding: 26px 24px; margin-bottom: 20px; }
@@ -791,6 +793,8 @@ storeName + addressLine + '\n' +
                     <ul>
                         <li><a href="#how-it-works">How It Works</a></li>
                         <li><a href="features">Features</a></li>
+                        <li><a href="new-product-auto-post">New Product Auto Post</a></li>
+                        <li><a href="ai-social-media-post-generator">AI Post Generator</a></li>
                         <li><a href="pricing">Pricing</a></li>
                         <li><a href="about">About</a></li>
                         <li><a href="contact">Contact</a></li>
@@ -823,6 +827,7 @@ storeName + addressLine + '\n' +
                 <nav class="footer-links-col" aria-label="Company navigation">
                     <h3>Company</h3>
                     <ul>
+                        <li><a href="https://frekto.ai/b/vidyback" target="_blank" rel="noopener">Latest Updates</a></li>
                         <li><a href="privacypolicy">Privacy Policy</a></li>
                         <li><a href="terms">Terms of Service</a></li>
                         <li><a href="cookies-policy">Cookies Policy</a></li>

@@ -20,7 +20,7 @@
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Lora:wght@400;500;600&display=swap"></noscript>
     <meta name="description" content="Free shipping policy generator for Shopify &amp; ecommerce stores. Build a complete shipping policy template with processing times, rates, and customs clauses - no signup.">
     <title>Free Shipping Policy Generator for Shopify &amp; Ecommerce Stores</title>
-    <link rel="canonical" href="https://www.vidyback.com/free-online-shipping-policy-generator">
+    <link rel="canonical" href="https://vidyback.com/free-online-shipping-policy-generator">
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     <link rel="icon" type="image/png" href="images/favicon.png">
@@ -28,15 +28,15 @@
     <link rel="apple-touch-icon" href="images/favicon.png">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="VidyBack">
-    <meta property="og:image" content="https://www.vidyback.com/images/og-image.png">
+    <meta property="og:image" content="https://vidyback.com/images/og-image.png">
     <meta property="og:title" content="Free Shipping Policy Generator for Shopify &amp; Ecommerce Stores">
     <meta property="og:description" content="Build a complete shipping policy template with processing times, rates, and customs clauses. No signup, nothing stored.">
-    <meta property="og:url" content="https://www.vidyback.com/free-online-shipping-policy-generator">
+    <meta property="og:url" content="https://vidyback.com/free-online-shipping-policy-generator">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@vidyback">
     <meta name="twitter:title" content="Free Shipping Policy Generator for Shopify &amp; Ecommerce Stores">
     <meta name="twitter:description" content="Build a complete shipping policy template with processing times, rates, and customs clauses. No signup, nothing stored.">
-    <meta name="twitter:image" content="https://www.vidyback.com/images/og-image.png">
+    <meta name="twitter:image" content="https://vidyback.com/images/og-image.png">
 
     <script type="application/ld+json">
     {
@@ -135,13 +135,15 @@
         .disclaimer-box { max-width: 1100px; margin: 28px auto 0; background: rgba(245,166,35,0.09); border: 1.5px solid rgba(245,166,35,0.4); border-radius: var(--border-radius-md); padding: 18px 22px; display: flex; gap: 14px; align-items: flex-start; }
         .disclaimer-box i { color: var(--color-gold); font-size: 1.3rem; margin-top: 2px; flex-shrink: 0; }
         .disclaimer-box strong { display: block; color: var(--color-text-dark); font-size: 0.95rem; margin-bottom: 4px; }
-        .disclaimer-box p { font-size: 0.88rem; color: var(--color-text-main); line-height: 1.55; }
+        .pp-grid > * { min-width: 0; }
+        .disclaimer-box > div { flex: 1; min-width: 0; text-align: left; }
+        .disclaimer-box p { font-size: 0.88rem; color: var(--color-text-main); line-height: 1.55; max-width: none; margin: 0; }
         .disclaimer-box.compact { margin: 0 0 18px; padding: 14px 18px; }
         .privacy-note { max-width: 1100px; margin: 14px auto 0; text-align: center; font-size: 0.85rem; color: var(--color-text-muted); display: flex; align-items: center; justify-content: center; gap: 8px; }
         .privacy-note i { color: var(--color-accent-green); }
         .tool-section { padding: 36px 0 80px; }
-        .pp-grid { display: grid; grid-template-columns: 1fr; gap: 24px; max-width: 1300px; margin: 0 auto; align-items: start; }
-        @media (min-width: 960px) { .pp-grid { grid-template-columns: 1fr 1.15fr; gap: 28px; } }
+        .pp-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; max-width: 1300px; margin: 0 auto; align-items: start; }
+        @media (min-width: 960px) { .pp-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 28px; } }
         .form-card { background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: var(--border-radius-lg); box-shadow: var(--shadow-md); padding: 26px 24px; margin-bottom: 20px; }
         .form-card h3 { font-size: 1.05rem; margin-bottom: 16px; }
         .field-group { margin-bottom: 18px; }
@@ -511,6 +513,8 @@
                     <ul>
                         <li><a href="/#how-it-works">How It Works</a></li>
                         <li><a href="features">Features</a></li>
+                        <li><a href="new-product-auto-post">New Product Auto Post</a></li>
+                        <li><a href="ai-social-media-post-generator">AI Post Generator</a></li>
                         <li><a href="pricing">Pricing</a></li>
                         <li><a href="about">About</a></li>
                         <li><a href="contact">Contact</a></li>
@@ -543,6 +547,7 @@
                 <nav class="footer-links-col" aria-label="Company navigation">
                     <h3>Company</h3>
                     <ul>
+                        <li><a href="https://frekto.ai/b/vidyback" target="_blank" rel="noopener">Latest Updates</a></li>
                         <li><a href="privacypolicy">Privacy Policy</a></li>
                         <li><a href="terms">Terms of Service</a></li>
                         <li><a href="cookies-policy">Cookies Policy</a></li>

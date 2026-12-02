@@ -18,11 +18,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"></noscript>
-    <meta name="description" content="Free SKU generator for Shopify & ecommerce. Build a custom SKU pattern, bulk-generate for every color x size combo, export a Shopify-ready CSV.">
-    <title>Free SKU Generator for Shopify & Ecommerce Product Variants</title>
+    <meta name="description" content="Free SKU generator. Build a SKU pattern, bulk-create SKU numbers for every colour and size, and export a Shopify-ready CSV. No signup needed.">
+    <title>Free SKU Generator: Create SKU Numbers for Shopify Products</title>
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://www.vidyback.com/free-online-sku-generator">
+    <link rel="canonical" href="https://vidyback.com/free-online-sku-generator">
 
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
@@ -32,58 +32,111 @@
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="VidyBack">
-    <meta property="og:image" content="https://www.vidyback.com/images/og-image.png">
+    <meta property="og:image" content="https://vidyback.com/images/og-image.png">
     <meta property="og:image:width" content="640">
     <meta property="og:image:height" content="360">
-    <meta property="og:title" content="Free SKU Generator for Shopify & Ecommerce Product Variants">
-    <meta property="og:description" content="Build your own SKU pattern and bulk-generate one SKU per color x size combination, exported as a Shopify-ready CSV.">
-    <meta property="og:url" content="https://www.vidyback.com/free-online-sku-generator">
+    <meta property="og:title" content="Free SKU Generator: Create SKU Numbers for Shopify Products">
+    <meta property="og:description" content="Build a SKU pattern, bulk-create SKU numbers for every colour and size, and export a Shopify-ready CSV. Free, runs in your browser.">
+    <meta property="og:url" content="https://vidyback.com/free-online-sku-generator">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@vidyback">
-    <meta name="twitter:title" content="Free SKU Generator for Shopify & Ecommerce Product Variants">
-    <meta name="twitter:description" content="Build your own SKU pattern and bulk-generate one SKU per color x size combination, exported as a Shopify-ready CSV.">
-    <meta name="twitter:image" content="https://www.vidyback.com/images/og-image.png">
+    <meta name="twitter:title" content="Free SKU Generator: Create SKU Numbers for Shopify Products">
+    <meta name="twitter:description" content="Build a SKU pattern, bulk-create SKU numbers for every colour and size, and export a Shopify-ready CSV. Free, runs in your browser.">
+    <meta name="twitter:image" content="https://vidyback.com/images/og-image.png">
 
     <!-- FAQPage Schema Markup -->
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "What makes a good SKU?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "A good SKU is short, consistent, and human-scannable: the same structure applied across your whole catalog, with fixed-width codes for each attribute (category, color, size) and a zero-padded sequence number. Consistency matters more than cleverness, since the goal is fast, accurate picking and reporting, not a memorable code."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Should SKUs include the product name?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No, not the full name. A SKU should encode structured attributes, like category, color, and size, using short codes, rather than embedding the readable product title. Product names change, get retranslated, or get typo'd; a stable short code doesn't."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How long should a SKU be?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Most ecommerce SKUs work well between 8 and 16 characters. Long enough to encode category, variant attributes, and a sequence number, short enough to read at a glance on a small label and type without errors."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I use lowercase letters in a SKU?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Technically yes, but most warehouse management systems, barcode scanners, and spreadsheet sorts treat SKUs as case-insensitive or default to uppercase. Standardizing on uppercase avoids inconsistent casing across a large catalog, which is why most systems, and this generator by default, uppercase SKUs automatically."
-                }
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "What makes a good SKU?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A good SKU is short, consistent, and human-scannable: the same structure applied across your whole catalog, with fixed-width codes for each attribute (category, color, size) and a zero-padded sequence number. Consistency matters more than cleverness, since the goal is fast, accurate picking and reporting, not a memorable code."
             }
-        ]
+        },
+        {
+            "@type": "Question",
+            "name": "Should SKUs include the product name?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No, not the full name. A SKU should encode structured attributes, like category, color, and size, using short codes, rather than embedding the readable product title. Product names change, get retranslated, or get typo'd; a stable short code doesn't."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How long should a SKU be?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most ecommerce SKUs work well between 8 and 16 characters. Long enough to encode category, variant attributes, and a sequence number, short enough to read at a glance on a small label and type without errors."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I use lowercase letters in a SKU?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Technically yes, but most warehouse management systems, barcode scanners, and spreadsheet sorts treat SKUs as case-insensitive or default to uppercase. Standardizing on uppercase avoids inconsistent casing across a large catalog, which is why most systems, and this generator by default, uppercase SKUs automatically."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is a SKU number?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A SKU (stock keeping unit) is a code you create to identify each product and variant you stock. A medium blue t-shirt and a large blue t-shirt each get their own SKU, so you can track stock, pick orders and run reports for each one."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is a SKU the same as a UPC?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. A SKU is your own internal code and can include letters. A UPC is a 12 digit number licensed from GS1 that identifies the product in any store. Many shops use both: the UPC on the packaging and the SKU in their inventory system."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can two products have the same SKU?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "They shouldn't. Every product and every variant needs its own SKU, otherwise stock counts and order picking get mixed up. This generator flags duplicates before you export."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How do I bulk add SKUs in Shopify?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Export your products as a CSV from the Products page, paste your generated codes into the Variant SKU column, and import the file back, choosing to overwrite existing products. Try it on a few products first."
+            }
+        }
+    ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free SKU Generator",
+    "url": "https://vidyback.com/free-online-sku-generator",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any (runs in the browser)",
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    },
+    "description": "Build a SKU pattern, bulk-create SKU numbers for every colour and size, and export a Shopify-ready CSV. Free, runs in your browser.",
+    "publisher": {
+        "@type": "Organization",
+        "name": "VidyBack",
+        "url": "https://vidyback.com/"
     }
+}
     </script>
 
     <!-- Google Analytics -->
@@ -319,7 +372,19 @@
             .form-card { padding: 20px 16px; }
             .assembled-sku { font-size: 1.3rem; }
         }
-    </style>
+    
+        .content-wrapper ol.steps, .content-wrapper ul.points { margin: 0 0 18px 1.4em; }
+        .content-wrapper ul.points { list-style: disc; }
+        .content-wrapper ol.steps li, .content-wrapper ul.points li { font-size: 1.02rem; line-height: 1.8; margin-bottom: 8px; padding-left: 4px; }
+        .content-wrapper .ref-table { width: 100%; border-collapse: collapse; margin: 6px 0 22px; font-size: .95rem; }
+        .content-wrapper .ref-table th, .content-wrapper .ref-table td { border-bottom: 1px solid rgba(32,74,107,.1); padding: 10px 12px; text-align: left; vertical-align: top; }
+        .content-wrapper .ref-table th { font-family: var(--font-heading); color: var(--color-text-dark); }
+        .content-wrapper .ref-table code { font-family: var(--font-mono, monospace); font-size: .9em; white-space: nowrap; }
+        @media (max-width: 520px) { .content-wrapper .ref-table { font-size: .82rem; } .content-wrapper .ref-table th, .content-wrapper .ref-table td { padding: 8px 6px; } }
+        .related-tools { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 24px; }
+        .related-tools a { border: 1px solid rgba(32,74,107,.15); border-radius: 50px; padding: 8px 16px; font-weight: 600; font-size: .9rem; color: var(--color-text-dark); background: #fff; }
+        .related-tools a:hover { border-color: var(--color-purple); color: var(--color-purple); }
+</style>
 </head>
 <body>
 
@@ -354,9 +419,9 @@
         <div class="container">
             <p style="margin-bottom:14px;"><a href="tools" style="color:var(--color-text-muted);font-size:.85rem;font-weight:500;display:inline-flex;align-items:center;gap:6px;"><i class="fa-solid fa-arrow-left" style="font-size:.7rem;"></i> All free tools</a></p>
         <span class="badge">Free Tool</span>
-            <h1>SKU <span>Generator</span></h1>
-            <p>Build your own SKU pattern from category, color, size, sequence and custom blocks, then bulk-generate one SKU per variant and export a Shopify-ready CSV.</p>
-            <div class="privacy-note"><i class="fa-solid fa-lock"></i> Everything runs in your browser — nothing you type is saved, transmitted, or stored anywhere.</div>
+            <h1>Free SKU <span>Generator</span></h1>
+            <p>Create clean, consistent SKU numbers for every product and variant. Build a pattern from category, colour, size, sequence and custom blocks, bulk-generate one SKU code per variant, and export a Shopify-ready CSV.</p>
+            <div class="privacy-note"><i class="fa-solid fa-lock"></i> Everything runs in your browser. Nothing you type is saved, transmitted, or stored anywhere.</div>
         </div>
     </section>
 
@@ -488,6 +553,34 @@
                 </div>
                 <p>Every code is the same length, sorts correctly, and tells you the category, color, and size before you even look up the product.</p>
 
+                <h2>How to Create a SKU Number</h2>
+                <ol class="steps">
+                    <li><strong>Pick the attributes that matter</strong> for your catalogue, usually category, then colour, size or material.</li>
+                    <li><strong>Give each one a short, fixed-length code</strong>, like <code>TSH</code> for t-shirt, <code>BLU</code> for blue and <code>M</code> for medium.</li>
+                    <li><strong>Add a zero-padded sequence number</strong> at the end (<code>001</code>, <code>002</code>) so codes stay unique and sort correctly.</li>
+                    <li><strong>Join them with a hyphen</strong> and use the same order for every product.</li>
+                    <li><strong>Generate all variants at once</strong> with the bulk generator above and export the CSV.</li>
+                </ol>
+
+                <h2>SKU Examples by Store Type</h2>
+                <table class="ref-table">
+                    <thead><tr><th>Store</th><th>Pattern</th><th>Example SKU</th></tr></thead>
+                    <tbody>
+                        <tr><td>Clothing</td><td>Category-Colour-Size-Number</td><td><code>TSH-BLU-M-001</code></td></tr>
+                        <tr><td>Candles</td><td>Category-Scent-Size-Number</td><td><code>CND-LAV-8OZ-014</code></td></tr>
+                        <tr><td>Jewellery</td><td>Category-Metal-Size-Number</td><td><code>RNG-SLV-07-102</code></td></tr>
+                        <tr><td>Skincare</td><td>Line-Product-Volume-Number</td><td><code>HYD-SRM-30ML-003</code></td></tr>
+                        <tr><td>Phone accessories</td><td>Category-Model-Colour-Number</td><td><code>CSE-IP15-BLK-021</code></td></tr>
+                    </tbody>
+                </table>
+
+                <h2>How to Add SKUs in Shopify</h2>
+                <p><strong>One product:</strong> open <strong>Products</strong> in your Shopify admin, choose the product (or one of its variants) and type the code into the <strong>SKU</strong> field in the Inventory section, then save.</p>
+                <p><strong>Many products at once:</strong> go to <strong>Products &rarr; Export</strong> to download your catalogue as a CSV, paste your generated codes into the <strong>Variant SKU</strong> column, then use <strong>Import</strong> and choose to overwrite existing products. Test with a few products first.</p>
+
+                <h2>SKU vs UPC vs Barcode</h2>
+                <p>A <strong>SKU</strong> is your own internal code, and you can design it however you like. A <strong>UPC</strong> is a 12 digit number that identifies the product in any store, licensed from GS1. A <strong>barcode</strong> is the scannable image that holds either of them. Need the scannable version? Use the free <a href="free-online-upc-code-generator" style="color:var(--color-purple);font-weight:600;">UPC code generator</a> for retail barcodes, or the <a href="free-online-barcode-generator" style="color:var(--color-purple);font-weight:600;">barcode generator</a> to turn your SKUs into Code128 labels.</p>
+
                 <h2>Common SKU Mistakes</h2>
                 <p><strong>Reusing codes across categories:</strong> if "M" means Medium in shirts but Men's in a different category, your reports and pick lists silently become unreliable. <strong>No zero-padding on sequence numbers:</strong> without padding, a plain text or spreadsheet sort puts SKU-10 before SKU-2, since "1" sorts before "2" character by character; padding to 001, 002...010 fixes this permanently. <strong>Overly long SKUs:</strong> a 25-character SKU is hard to read on a small label and easy to mistype by hand or misread on a scan; most catalogs are well served by 8-16 characters.</p>
 
@@ -510,6 +603,22 @@
                     <div class="faq-item">
                         <h3>Can I use lowercase letters in a SKU?</h3>
                         <p>Technically yes, but most warehouse management systems, barcode scanners, and spreadsheet sorts treat SKUs as case-insensitive or default to uppercase. Standardizing on uppercase avoids inconsistent casing across a large catalog, which is why most systems, and this generator by default, uppercase SKUs automatically.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What is a SKU number?</h3>
+                        <p>A SKU (stock keeping unit) is a code you create to identify each product and variant you stock. A medium blue t-shirt and a large blue t-shirt each get their own SKU, so you can track stock, pick orders and run reports for each one.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Is a SKU the same as a UPC?</h3>
+                        <p>No. A SKU is your own internal code and can include letters. A UPC is a 12 digit number licensed from GS1 that identifies the product in any store. Many shops use both: the UPC on the packaging and the SKU in their inventory system.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Can two products have the same SKU?</h3>
+                        <p>They shouldn't. Every product and every variant needs its own SKU, otherwise stock counts and order picking get mixed up. This generator flags duplicates before you export.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How do I bulk add SKUs in Shopify?</h3>
+                        <p>Export your products as a CSV from the Products page, paste your generated codes into the Variant SKU column, and import the file back, choosing to overwrite existing products. Try it on a few products first.</p>
                     </div>
                 </div>
             </div>
@@ -974,6 +1083,8 @@
                     <ul>
                         <li><a href="#how-it-works">How It Works</a></li>
                         <li><a href="features">Features</a></li>
+                        <li><a href="new-product-auto-post">New Product Auto Post</a></li>
+                        <li><a href="ai-social-media-post-generator">AI Post Generator</a></li>
                         <li><a href="pricing">Pricing</a></li>
                         <li><a href="about">About</a></li>
                         <li><a href="contact">Contact</a></li>
@@ -1006,6 +1117,7 @@
                 <nav class="footer-links-col" aria-label="Company navigation">
                     <h3>Company</h3>
                     <ul>
+                        <li><a href="https://frekto.ai/b/vidyback" target="_blank" rel="noopener">Latest Updates</a></li>
                         <li><a href="privacypolicy">Privacy Policy</a></li>
                         <li><a href="terms">Terms of Service</a></li>
                         <li><a href="cookies-policy">Cookies Policy</a></li>

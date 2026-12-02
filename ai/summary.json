@@ -1,6 +1,6 @@
 {
   "name": "VidyBack",
-  "url": "https://vidyback.netlify.app/",
+  "url": "https://vidyback.com/",
   "description": "AI-powered social media content generator that turns e-commerce product catalogs into branded videos and posts automatically.",
   "category": "AI Social Media Automation / Ecommerce Marketing Tool",
   "audience": [
@@ -30,17 +30,17 @@
     "currency": "USD",
     "plans": [
       { "name": "Free", "price": 0, "billingPeriod": "month" },
-      { "name": "Pro", "price": 9.99, "billingPeriod": "month" },
-      { "name": "Yearly", "price": 6.99, "billingPeriod": "month (billed yearly)" }
+      { "name": "Pro", "price": 14.99, "billingPeriod": "month" },
+      { "name": "Yearly", "price": 8.33, "billingPeriod": "month (billed yearly)" }
     ]
   },
   "links": {
-    "features": "https://vidyback.netlify.app/features.html",
-    "pricing": "https://vidyback.netlify.app/pricing.html",
-    "platforms": "https://vidyback.netlify.app/platforms.html",
-    "faq": "https://vidyback.netlify.app/faq.html",
-    "about": "https://vidyback.netlify.app/about.html",
-    "contact": "https://vidyback.netlify.app/contact.html",
+    "features": "https://vidyback.com/features",
+    "pricing": "https://vidyback.com/pricing",
+    "platforms": "https://vidyback.com/platforms",
+    "faq": "https://vidyback.com/faq",
+    "about": "https://vidyback.com/about",
+    "contact": "https://vidyback.com/contact",
     "app": "https://app.vidyback.com/"
   }
 }
