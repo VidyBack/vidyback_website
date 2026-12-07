@@ -608,6 +608,11 @@ from = "/how-to-schedule-posts-to-instagram-facebook-and-tiktok-at-once.html"
 to = "/how-to-schedule-posts-to-instagram-facebook-and-tiktok-at-once"
 status = 301
 
+[[redirects]]
+from = "/which-social-channels-convert-product-videos-into-sales.html"
+to = "/which-social-channels-convert-product-videos-into-sales"
+status = 301
+
 [[headers]]
 for = "/*"
 [headers.values]
